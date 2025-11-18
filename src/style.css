@@ -1,0 +1,136 @@
+body {
+    background-image: url(https://wallpapercat.com/w/full/6/2/a/2117716-3840x2160-desktop-4k-dark-wallpaper-photo.jpg);
+    background-size:cover;
+    filter: brightness(70%);
+}
+
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 6px solid rgba(73, 49, 59, 0.622);
+    background-image: url(https://i.etsystatic.com/28944172/r/il/f4226d/3792855982/il_fullxfull.3792855982_8l1u.jpg);
+    background-size: cover;
+    border-radius: 50%;
+    position: absolute;
+    left: 4%;
+    top: 4%;
+    box-shadow: -5px 2px 5px rgba(255, 255, 255, 0.3);
+}
+
+.outline {
+    width: 340px;
+    height: 340px;
+    border: 2px solid rgba(255, 255, 255, 0.622);
+    border-radius: 50%;
+    position: relative;
+    left: 42%;
+    box-shadow: 2px -5px 5px rgba(255, 255, 255, 0.3);
+}
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+}
+.hour {
+    width: 4px;
+    height: 80px;
+    background: black;
+}
+.minute {
+    width: 3px;
+    height: 110px;
+    background: rgb(209, 68, 157);
+}
+.second {
+    width: 2px;
+    height: 130px;
+    background: rgb(57, 5, 64);
+}
+
+.mark {
+    position: absolute;
+    background: black;
+    width: 3px;
+    height: 15px;
+    left: 50%;
+    top: 10px;
+    transform-origin: center 140px;
+    display: flex;
+    gap: 5px;
+    box-shadow: -5px 2px 5px rgba(0, 0, 0, 0.966);
+}
+.mark-text {
+    font-size: 20px;
+}
+
+.hour-mark {
+    width: 3px;
+    height: 15px;
+}
+.minute-mark {
+    width: 1px;
+    height: 8px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.cat-paw {
+    width: 80px;
+    height: 90px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cat-paw:hover {
+    transform: scale(1.1);
+}
+
+.btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px 10px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+.stop {
+    background-color: transparent;
+    color: black;
+}
+
+.cont {
+    background-color: transparent;
+    color: black;
+}
+
+.start {
+    background-color: transparent;
+    color: black;
+}
+
+.buttons > img {
+    display: none;
+}
+
+.paw {
+    border-radius: 50%;
+    box-shadow: -5px 2px 5px rgba(255, 255, 255, 0.3);
+}
