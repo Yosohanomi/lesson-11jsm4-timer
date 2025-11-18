@@ -23,7 +23,7 @@ body {
     border: 2px solid rgba(255, 255, 255, 0.622);
     border-radius: 50%;
     position: relative;
-    left: 42%;
+    left: 40%;
     box-shadow: 2px -5px 5px rgba(255, 255, 255, 0.3);
 }
 .hand {
@@ -133,4 +133,18 @@ body {
 .paw {
     border-radius: 50%;
     box-shadow: -5px 2px 5px rgba(255, 255, 255, 0.3);
+}
+
+#stationarClock {
+    position: absolute;
+    left: 40%;
+    margin-top: 30px;
+    font-family: 'Orbitron', monospace;
+    font-size: 60px;
+    color: white;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px white;
 }
