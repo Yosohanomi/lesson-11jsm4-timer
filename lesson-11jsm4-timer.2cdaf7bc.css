@@ -1,0 +1,133 @@
+body {
+  filter: brightness(70%);
+  background-image: url("https://wallpapercat.com/w/full/6/2/a/2117716-3840x2160-desktop-4k-dark-wallpaper-photo.jpg");
+  background-size: cover;
+}
+
+.clock {
+  background-image: url("https://i.etsystatic.com/28944172/r/il/f4226d/3792855982/il_fullxfull.3792855982_8l1u.jpg");
+  background-size: cover;
+  border: 6px solid #49313b9f;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  top: 4%;
+  left: 4%;
+  box-shadow: -5px 2px 5px #ffffff4d;
+}
+
+.outline {
+  border: 2px solid #ffffff9f;
+  border-radius: 50%;
+  width: 340px;
+  height: 340px;
+  position: relative;
+  left: 42%;
+  box-shadow: 2px -5px 5px #ffffff4d;
+}
+
+.hand {
+  transform-origin: bottom;
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+}
+
+.hour {
+  background: #000;
+  width: 4px;
+  height: 80px;
+}
+
+.minute {
+  background: #d1449d;
+  width: 3px;
+  height: 110px;
+}
+
+.second {
+  background: #390540;
+  width: 2px;
+  height: 130px;
+}
+
+.mark {
+  transform-origin: 50% 140px;
+  background: #000;
+  gap: 5px;
+  width: 3px;
+  height: 15px;
+  display: flex;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  box-shadow: -5px 2px 5px #000000f6;
+}
+
+.mark-text {
+  font-size: 20px;
+}
+
+.hour-mark {
+  width: 3px;
+  height: 15px;
+}
+
+.minute-mark {
+  width: 1px;
+  height: 8px;
+}
+
+.buttons {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+  display: flex;
+}
+
+.cat-paw {
+  cursor: pointer;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 90px;
+  transition: transform .2s;
+  display: flex;
+  position: relative;
+}
+
+.cat-paw:hover {
+  transform: scale(1.1);
+}
+
+.btn {
+  cursor: pointer;
+  z-index: 10;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.stop, .cont, .start {
+  color: #000;
+  background-color: #0000;
+}
+
+.buttons > img {
+  display: none;
+}
+
+.paw {
+  border-radius: 50%;
+  box-shadow: -5px 2px 5px #ffffff4d;
+}
+/*# sourceMappingURL=lesson-11jsm4-timer.2cdaf7bc.css.map */
