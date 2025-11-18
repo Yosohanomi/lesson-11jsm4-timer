@@ -716,10 +716,7 @@ function hmrAccept(bundle /*: ParcelRequire */ , id /*: string */ ) {
 },{}],"a0t4e":[function(require,module,exports,__globalThis) {
 let now = 0;
 let intervalId = null;
-const stopBtn = document.getElementById("stop");
-const continueBtn = document.getElementById("continue");
-const startAgainBtn = document.getElementById("again");
-function updateClock() {
+function updateAnalogClock() {
     now++;
     let secondDeg = now % 60 * 6;
     let minuteDeg = now % 3600 * 0.1;
@@ -728,26 +725,73 @@ function updateClock() {
     document.getElementById('minuteHand').style.transform = `translateX(-50%) rotate(${minuteDeg}deg)`;
     document.getElementById('hourHand').style.transform = `translateX(-50%) rotate(${hourDeg}deg)`;
 }
-function startClock() {
-    stopClock();
-    intervalId = setInterval(updateClock, 1000);
+function startAnalogClock() {
+    stopAnalogClock();
+    intervalId = setInterval(updateAnalogClock, 1000);
 }
-function stopClock() {
+function stopAnalogClock() {
     if (intervalId) {
         clearInterval(intervalId);
         intervalId = null;
     }
 }
-function resetClock() {
-    stopClock();
+function resetAnalogClock() {
+    stopAnalogClock();
     now = 0;
-    updateClock();
-    startClock();
+    updateAnalogClock();
+    startAnalogClock();
 }
-startClock();
-stopBtn.addEventListener("click", stopClock);
-continueBtn.addEventListener("click", startClock);
-startAgainBtn.addEventListener("click", resetClock);
+let hours = 0;
+let minutes = 0;
+let seconds = 0;
+let digitalIntervalId = null;
+function updateDigitalClock() {
+    seconds++;
+    if (seconds >= 60) {
+        seconds = 0;
+        minutes++;
+    }
+    if (minutes >= 60) {
+        minutes = 0;
+        hours++;
+    }
+    const format = (num)=>num < 10 ? '0' + num : num;
+    document.getElementById('stationarClock').textContent = `${format(hours)}:${format(minutes)}:${format(seconds)}`;
+}
+function startDigitalClock() {
+    stopDigitalClock();
+    digitalIntervalId = setInterval(updateDigitalClock, 1000);
+}
+function stopDigitalClock() {
+    if (digitalIntervalId) {
+        clearInterval(digitalIntervalId);
+        digitalIntervalId = null;
+    }
+}
+function resetDigitalClock() {
+    stopDigitalClock();
+    hours = 0;
+    minutes = 0;
+    seconds = 0;
+    document.getElementById('stationarClock').textContent = '00:00:00';
+    startDigitalClock();
+}
+function stopAllClocks() {
+    stopAnalogClock();
+    stopDigitalClock();
+}
+function startAllClocks() {
+    startAnalogClock();
+    startDigitalClock();
+}
+function resetAllClocks() {
+    resetAnalogClock();
+    resetDigitalClock();
+}
+startAllClocks();
+document.getElementById("stop").addEventListener("click", stopAllClocks);
+document.getElementById("continue").addEventListener("click", startAllClocks);
+document.getElementById("again").addEventListener("click", resetAllClocks);
 
 },{}]},["5j6Kf","a0t4e"], "a0t4e", "parcelRequiref488", {})
 

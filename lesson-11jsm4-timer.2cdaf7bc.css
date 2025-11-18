@@ -23,7 +23,7 @@ body {
   width: 340px;
   height: 340px;
   position: relative;
-  left: 42%;
+  left: 40%;
   box-shadow: 2px -5px 5px #ffffff4d;
 }
 
@@ -129,5 +129,19 @@ body {
 .paw {
   border-radius: 50%;
   box-shadow: -5px 2px 5px #ffffff4d;
+}
+
+#stationarClock {
+  color: #fff;
+  text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  margin-top: 30px;
+  padding: 20px;
+  font-family: Orbitron, monospace;
+  font-size: 60px;
+  position: absolute;
+  left: 40%;
+  box-shadow: 0 0 15px #fff;
 }
 /*# sourceMappingURL=lesson-11jsm4-timer.2cdaf7bc.css.map */
